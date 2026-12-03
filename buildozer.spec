@@ -1,5 +1,5 @@
 [app]
-title = Focus & Wellness
+title = Focus and Wellness
 package.name = focuswellness
 package.domain = org.jon
 source.dir = .
